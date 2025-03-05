@@ -1,4 +1,4 @@
-Welcome to the Midelcasai.com wiki!
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
